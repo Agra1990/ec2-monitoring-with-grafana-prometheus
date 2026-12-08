@@ -1,0 +1,23 @@
+1  sudo mkdir -p /usr/libexec/docker/cli-plugins
+    2  sudo curl -SL "https://github.com/docker/compose/releases/latest/download/docker-compose-linux-$(uname -m)" -o /usr/libexec/docker/cli-plugins/docker-compose
+    3  sudo chmod +x /usr/libexec/docker/cli-plugins/docker-compose
+    4  docker --version
+    5  docker compose version
+    6  sudo apt-get update
+    7  sudo apt-get install -y docker.io docker-compose-v2
+    8  sudo usermod -aG docker $USER
+    9  newgrp docker
+   10  sudo dnf update -y
+   11  sudo dnf install -y docker
+   12  sudo systemctl start docker
+   13  sudo systemctl enable docker
+   14  sudo usermod -aG docker ec2-user
+   15  newgrp docker
+   16  sudo dnf install git  -y 
+   17  sudo git clone https://github.com/Agra1990/ec2-monitoring-with-grafana-prometheus.git
+   18  ls
+   19  cd ec2-monitoring-with-grafana-prometheus/
+   20  ls
+   21  docker compose -f ./build-process/docker-compose.yml up -d
+   22  docker ps
+   23  history
